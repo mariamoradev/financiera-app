@@ -1,0 +1,8 @@
+region       = "us-east-1"
+project_name = "financiera_app"
+env          = "dev"
+owner        = "devTeam"
+
+lambda_zip_register = "lambdas/register.zip"
+lambda_zip_login    = "lambdas/login.zip"
+lambda_zip_notify   = "lambdas/notify.zip"
